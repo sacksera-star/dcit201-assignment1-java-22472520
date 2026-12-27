@@ -1,4 +1,4 @@
-// Name: Agumbillah Ted Sacksera | Student ID: 22472520 | Question 1
+// Name: Agumbillah Ted Sacksera | Student ID: 22472520 | Question 01
 
 public class WalletTest {
     public static void main(String[] args) {
