@@ -1,4 +1,4 @@
-// Name: Agumbillah Ted Sacksera | Student ID: 22472520 | Question 1
+// Name: Agumbillah Ted Sacksera | Student ID: 22472520 | Question 01
 
 public class MoMoWallet {
     public static final double DAILY_LIMIT = 5000.0;
